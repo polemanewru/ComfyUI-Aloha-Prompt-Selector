@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfyui-aloha-prompt-selector"
+version = "1.0.0"
+description = "A powerful and flexible prompt selection & batching node suite for ComfyUI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Aloha Team" }
+]
+keywords = ["comfyui", "custom-nodes", "prompt-selector", "prompt-batch", "stable-diffusion"]
+classifiers = [
+    "Framework :: Robot Framework",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/aloha-plugins/ComfyUI-Aloha-Prompt-Selector"
+Repository = "https://github.com/aloha-plugins/ComfyUI-Aloha-Prompt-Selector"
+
+[project.entry-points."comfyui.custom_nodes"]
+comfyui_aloha_prompt_selector = "."
+
+[tool.comfy]
+PublisherId = "aloha"
+DisplayName = "Aloha Prompt Selector"
+Icon = "🌺"

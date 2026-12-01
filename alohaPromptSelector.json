@@ -1,0 +1,23 @@
+{
+  "settings": {
+    "active_color": "#325e3d",
+    "inactive_color": "#2a2a2a",
+    "text_color": "#ffffff"
+  },
+  "categories": [
+    {
+      "id": "cat_1",
+      "name": "General"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "btn_1",
+      "category_id": "cat_1",
+      "title": "prompt 1",
+      "prompt": "type prompt here",
+      "active": true
+    }
+  ],
+  "selected_category": "cat_1"
+}
